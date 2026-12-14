@@ -10,13 +10,13 @@ namespace StudentGradeCalculator
             Console.WriteLine("Student Grade Calculator");
             Console.WriteLine("------------------------");
 
-            Console.Write("Enter student ID: ");
+            Console.Write("Enter your student ID: ");
             string id = Console.ReadLine() ?? "";
 
-            Console.Write("Enter first name: ");
+            Console.Write("Enter your first name: ");
             string firstName = Console.ReadLine() ?? "";
 
-            Console.Write("Enter last name: ");
+            Console.Write("Enter your last name: ");
             string lastName = Console.ReadLine() ?? "";
 
             Console.WriteLine("1. Undergraduate");
@@ -75,7 +75,7 @@ namespace StudentGradeCalculator
 
             Console.WriteLine("\nStudent Results");
             Console.WriteLine("------------------------");
-            Console.WriteLine($"ID: {student.StudentId}");
+            Console.WriteLine($"Student ID: {student.StudentId}");
             Console.WriteLine($"Name: {student.FullName}");
             Console.WriteLine($"Type: {student.GetStudentType()}");
             Console.WriteLine($"Grades: {string.Join(", ", student.Grades)}");
